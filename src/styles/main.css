@@ -1,0 +1,15 @@
+﻿@import './base/reset.css';
+@import './base/variables.css';
+@import './base/typography.css';
+@import './base/global.css';
+
+@import './layout/header.css';
+@import './layout/footer.css';
+
+@import './sections/hero.css';
+@import './sections/services.css';
+@import './sections/about.css';
+@import './sections/testimonials.css';
+@import './sections/contact.css';
+
+@import './responsive.css';
